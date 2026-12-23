@@ -1,6 +1,6 @@
 cask "petal" do
-  version "0.5.1"
-  sha256 "11f6fc0653d1b32223af38dbd294cc3f04d834e11235233c75386dca89275339"
+  version "0.6.0"
+  sha256 "8f9a5e75859a800505289f8900501a3af91ce84d8507bd5c4d6fcb759e83891b"
 
   url "https://github.com/henrydennis/petal/releases/download/v#{version}/Petal-#{version}.dmg"
   name "Petal"
@@ -13,7 +13,7 @@ cask "petal" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: :ventura
+  depends_on macos: :sequoia
 
   app "Petal.app"
 
@@ -26,8 +26,7 @@ cask "petal" do
   caveats <<~EOS
     Petal isn't notarized by Apple yet, so macOS blocks it the first time it opens.
     Open it once, click Done, then go to System Settings › Privacy & Security and
-    click Open Anyway next to the message about Petal. Or run:
-      xattr -dr com.apple.quarantine #{appdir}/Petal.app
+    click Open Anyway next to the message about Petal.
 
     For a complete picture, give Petal Full Disk Access when it asks.
   EOS
