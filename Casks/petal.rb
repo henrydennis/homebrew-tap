@@ -1,6 +1,6 @@
 cask "petal" do
-  version "0.7.1"
-  sha256 "9f816709263737ecad323dc89ec37674be55f5aee156f7360b0c517c36c5736d"
+  version "0.7.2"
+  sha256 "e45df554161a4db7a22cb86ec6e119388eaafffb353ed9a96d329b42baf6f7b6"
 
   url "https://github.com/henrydennis/petal/releases/download/v#{version}/Petal-#{version}.dmg"
   name "Petal"
